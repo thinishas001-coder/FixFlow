@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>FixFlow | IT Support Portal</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <div class="logo">FixFlow</div>
+
+        <nav>
+            <a href="#">Home</a>
+            <a href="#services">Services</a>
+            <a href="#about">About</a>
+        </nav>
+    </header>
+
+    <section class="hero">
+
+        <div class="hero-content">
+
+            <p class="tagline">YOUR DIGITAL IT SUPPORT PARTNER</p>
+
+            <h1>
+                IT Problems?
+                <span>We've Got You Covered.</span>
+            </h1>
+
+            <p class="description">
+                Report technical issues, get support and track
+                your requests easily with FixFlow.
+            </p>
+
+            <button id="reportButton">
+                Report an Issue
+            </button>
+
+        </div>
+
+    </section>
+
+    <!-- Employee Issue Form -->
+
+    <section class="issue-section" id="issueSection">
+
+        <div class="issue-container">
+
+            <h2>Report an IT Issue</h2>
+
+            <p>Fill in the details below to submit your request.</p>
+
+            <form id="issueForm">
+
+                <label for="employeeName">Employee Name</label>
+                <input type="text" id="employeeName"
+                    placeholder="Enter your name" required>
+
+                <label for="employeeId">Employee ID</label>
+                <input type="text" id="employeeId"
+                    placeholder="Enter your employee ID" required>
+
+                <label for="department">Department</label>
+                <select id="department" required>
+                    <option value="">Select Department</option>
+                    <option>Human Resources</option>
+                    <option>Finance</option>
+                    <option>IT</option>
+                    <option>Marketing</option>
+                    <option>Operations</option>
+                    <option>Other</option>
+                </select>
+
+                <label for="category">Issue Category</label>
+                <select id="category" required>
+                    <option value="">Select Issue Category</option>
+                    <option>Hardware</option>
+                    <option>Software</option>
+                    <option>Network</option>
+                </select>
+
+                <label for="priority">Priority</label>
+                <select id="priority" required>
+                    <option value="">Select Priority</option>
+                    <option>Low</option>
+                    <option>Medium</option>
+                    <option>High</option>
+                </select>
+
+                <label for="description">Issue Description</label>
+                <textarea id="description"
+                    placeholder="Describe your issue..."
+                    rows="5" required></textarea>
+
+                <button type="submit">
+                    Submit Request
+                </button>
+
+            </form>
+
+            <div id="successMessage"></div>
+
+        </div>
+
+    </section>
+
+          <!-- Ticket Tracking Section -->
+
+    <section class="tracking-section" id="trackingSection">
+
+        <div class="tracking-container">
+
+            <h2>Track Your Request</h2>
+
+            <p>Enter your Ticket ID to check your request status.</p>
+
+            <form id="trackingForm">
+
+                <label for="searchTicketId">Ticket ID</label>
+
+                <input
+                    type="text"
+                    id="searchTicketId"
+                    placeholder="Enter your Ticket ID"
+                    required
+                >
+
+                <button type="submit">
+                    Track Request
+                </button>
+
+            </form>
+
+            <div id="trackingResult"></div>
+
+        </div>
+
+    </section>
+
+    <section class="services" id="services">
+
+        <h2>Our Support Services</h2>
+
+        <div class="service-container">
+
+            <div class="service-card">
+                <h3>💻 Hardware Support</h3>
+                <p>Get help with laptop and computer problems.</p>
+            </div>
+
+            <div class="service-card">
+                <h3>⚙️ Software Support</h3>
+                <p>Resolve application and software issues.</p>
+            </div>
+
+            <div class="service-card">
+                <h3>🌐 Network Support</h3>
+                <p>Get assistance with internet and connectivity.</p>
+            </div>
+
+        </div>
+
+    </section>
+
+    <section class="about" id="about">
+
+        <h2>Why FixFlow?</h2>
+
+        <p>
+            FixFlow makes IT support simple, organized
+            and accessible for every employee.
+        </p>
+
+    </section>
+
+        <!-- Admin Panel Section -->
+
+    <section class="admin-section" id="adminSection">
+
+        <div class="admin-container">
+
+            <h2>Admin Panel</h2>
+
+            <p>Manage employee support requests.</p>
+
+            <!-- Dashboard Summary -->
+
+<div class="dashboard-summary">
+
+    <div class="summary-card">
+        <h3>Total Tickets</h3>
+        <p id="totalTickets">0</p>
+    </div>
+
+    <div class="summary-card">
+        <h3>Submitted</h3>
+        <p id="submittedTickets">0</p>
+    </div>
+
+    <div class="summary-card">
+        <h3>In Progress</h3>
+        <p id="inProgressTickets">0</p>
+    </div>
+
+    <div class="summary-card">
+        <h3>Resolved</h3>
+        <p id="resolvedTickets">0</p>
+    </div>
+
+</div>
+
+
+      <!-- Admin Ticket Search -->
+
+<div class="admin-search">
+    <h3>Search Employee Ticket</h3>
+
+    <input
+        type="text"
+        id="adminSearch"
+        placeholder="Enter Ticket ID"
+    >
+
+    <button type="button" id="searchAdminButton">
+        Search Ticket
+    </button>
+</div>
+
+
+<!-- Ticket Priority Filter -->
+
+<div class="priority-filter">
+
+    <label for="priorityFilter">Filter by Priority:</label>
+
+    <select id="priorityFilter">
+        <option value="All">All Priorities</option>
+        <option value="High">High</option>
+        <option value="Medium">Medium</option>
+        <option value="Low">Low</option>
+    </select>
+
+</div>
+
+            <div id="adminTickets">
+
+                <!-- Ticket details will appear here -->
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <footer>
+        <p>© 2026 FixFlow. All Rights Reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

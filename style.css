@@ -1,0 +1,1036 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f5f7fc;
+    color: #1e293b;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 22px 8%;
+    background-color: white;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.06);
+}
+
+.logo {
+    font-size: 30px;
+    font-weight: bold;
+    color: #2563eb;
+}
+
+nav a {
+    text-decoration: none;
+    color: #334155;
+    margin-left: 30px;
+}
+
+nav a:hover {
+    color: #2563eb;
+}
+
+.hero {
+    min-height: 450px;
+    display: flex;
+    align-items: center;
+    padding: 70px 10%;
+    background: linear-gradient(120deg, #eff6ff, #dbeafe);
+}
+
+.hero-content {
+    max-width: 750px;
+}
+
+.tagline {
+    color: #2563eb;
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    margin-bottom: 20px;
+}
+
+.hero h1 {
+    font-size: 48px;
+    line-height: 1.2;
+    margin-bottom: 22px;
+    color: #172554;
+}
+
+.hero h1 span {
+    display: block;
+    color: #2563eb;
+}
+
+.description {
+    font-size: 18px;
+    line-height: 1.7;
+    color: #64748b;
+    margin-bottom: 28px;
+}
+
+button {
+    background-color: #2563eb;
+    color: white;
+    border: none;
+    padding: 15px 28px;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #1d4ed8;
+}
+
+/* Issue reporting form */
+
+.issue-section {
+    display: none;
+    padding: 60px 20px;
+    background-color: #f1f5f9;
+}
+
+.issue-container {
+    max-width: 600px;
+    margin: auto;
+    padding: 35px;
+    background-color: white;
+    border-radius: 12px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+}
+
+.issue-container h2 {
+    color: #1d4ed8;
+    margin-bottom: 12px;
+    text-align: center;
+}
+
+.issue-container > p {
+    text-align: center;
+    color: #64748b;
+    margin-bottom: 25px;
+}
+
+#issueForm {
+    display: flex;
+    flex-direction: column;
+}
+
+#issueForm label {
+    margin-bottom: 8px;
+    margin-top: 15px;
+    font-weight: bold;
+}
+
+#issueForm input,
+#issueForm select,
+#issueForm textarea {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #cbd5e1;
+    border-radius: 7px;
+    font-size: 15px;
+    font-family: Arial, sans-serif;
+}
+
+#issueForm textarea {
+    resize: vertical;
+}
+
+#issueForm button {
+    margin-top: 25px;
+}
+
+#successMessage {
+    margin-top: 20px;
+    color: #15803d;
+    font-weight: bold;
+    text-align: center;
+    line-height: 1.7;
+}
+
+.services {
+    padding: 65px 8%;
+    text-align: center;
+}
+
+.services h2,
+.about h2 {
+    font-size: 30px;
+    margin-bottom: 35px;
+    color: #172554;
+}
+
+.service-container {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+.service-card {
+    background-color: white;
+    padding: 30px 22px;
+    border-radius: 12px;
+    width: 280px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.06);
+}
+
+.service-card h3 {
+    color: #2563eb;
+    margin-bottom: 15px;
+}
+
+.service-card p {
+    color: #64748b;
+    line-height: 1.6;
+}
+
+.about {
+    padding: 55px 10%;
+    text-align: center;
+    background-color: #eff6ff;
+}
+
+.about p {
+    font-size: 17px;
+    color: #64748b;
+    line-height: 1.7;
+}
+
+footer {
+    background-color: #172554;
+    color: white;
+    text-align: center;
+    padding: 22px;
+}
+
+@media (max-width: 600px) {
+    header {
+        flex-direction: column;
+        gap: 18px;
+    }
+
+    nav a {
+        margin: 0 8px;
+    }
+
+    .hero h1 {
+        font-size: 34px;
+    }
+
+    .service-container {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .issue-container {
+        padding: 22px;
+    }
+}
+
+
+/* Ticket Tracking Section */
+
+.tracking-section {
+    padding: 70px 20px;
+    background-color: #f4f7fb;
+}
+
+.tracking-container {
+    max-width: 600px;
+    margin: auto;
+    padding: 35px;
+    background-color: white;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+}
+
+.tracking-container h2 {
+    text-align: center;
+    color: #1e3a5f;
+    margin-bottom: 12px;
+}
+
+.tracking-container p {
+    text-align: center;
+    color: #666;
+    margin-bottom: 25px;
+}
+
+.tracking-container label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: bold;
+}
+
+.tracking-container input {
+    width: 100%;
+    padding: 13px;
+    margin-bottom: 20px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    box-sizing: border-box;
+    font-size: 15px;
+}
+
+.tracking-container button {
+    width: 100%;
+    padding: 13px;
+    background-color: #1e3a5f;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.tracking-container button:hover {
+    background-color: #294f7d;
+}
+
+#trackingResult {
+    margin-top: 20px;
+}
+
+
+/* Admin Panel Section */
+
+.admin-section {
+    padding: 70px 20px;
+    background-color: #eef2f7;
+}
+
+.admin-container {
+    max-width: 900px;
+    margin: auto;
+    padding: 35px;
+    background-color: white;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+}
+
+.admin-container h2 {
+    text-align: center;
+    color: #1e3a5f;
+    margin-bottom: 12px;
+}
+
+.admin-container p {
+    text-align: center;
+    color: #666;
+    margin-bottom: 25px;
+}
+
+#adminTickets {
+    margin-top: 25px;
+}
+
+/* Admin Ticket Card Design */
+
+.admin-ticket {
+    padding: 25px;
+    margin-top: 20px;
+    background-color: #f8faff;
+    border: 1px solid #dce5f0;
+    border-left: 5px solid #1e3a5f;
+    border-radius: 10px;
+}
+
+.admin-ticket h3 {
+    color: #1e3a5f;
+    margin-bottom: 20px;
+}
+
+.admin-ticket p {
+    text-align: left;
+    margin: 12px 0;
+    color: #444;
+}
+
+.admin-ticket label {
+    display: block;
+    margin-top: 20px;
+    margin-bottom: 8px;
+    font-weight: bold;
+}
+
+.admin-ticket select {
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 15px;
+}
+
+.admin-ticket button {
+    padding: 11px 22px;
+    margin-left: 10px;
+    background-color: #1e3a5f;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.admin-ticket button:hover {
+    background-color: #294f7d;
+}
+
+
+/* Dashboard Summary Design */
+
+.dashboard-summary {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+    margin-top: 30px;
+    margin-bottom: 35px;
+}
+
+.summary-card {
+    padding: 25px 15px;
+    background-color: #f4f7fb;
+    border: 1px solid #dce5f0;
+    border-radius: 10px;
+    text-align: center;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.05);
+}
+
+.summary-card h3 {
+    color: #1e3a5f;
+    font-size: 15px;
+    margin-bottom: 15px;
+}
+
+.summary-card p {
+    color: #1e3a5f;
+    font-size: 30px;
+    font-weight: bold;
+    margin: 0;
+}
+
+/* Mobile Responsive Design */
+
+@media (max-width: 700px) {
+    .dashboard-summary {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/* Admin Search Design */
+
+.admin-search {
+    margin: 30px 0;
+    padding: 25px;
+    background-color: #f8faff;
+    border: 1px solid #dce5f0;
+    border-radius: 10px;
+}
+
+.admin-search h3 {
+    color: #1e3a5f;
+    margin-bottom: 18px;
+}
+
+.admin-search input {
+    width: 65%;
+    padding: 14px;
+    border: 1px solid #cbd5e1;
+    border-radius: 7px;
+    font-size: 15px;
+    outline: none;
+    box-sizing: border-box;
+}
+
+.admin-search input:focus {
+    border-color: #1e3a5f;
+    box-shadow: 0 0 5px rgba(30, 58, 95, 0.2);
+}
+
+.admin-search button {
+    padding: 14px 22px;
+    margin-left: 8px;
+    background-color: #1e3a5f;
+    color: white;
+    border: none;
+    border-radius: 7px;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+.admin-search button:hover {
+    background-color: #294f7d;
+}
+
+
+
+/* Delete Ticket Button */
+
+.admin-ticket button[onclick*="deleteTicket"] {
+    background-color: #dc3545;
+    color: white;
+    padding: 11px 22px;
+    margin-left: 10px;
+    border: none;
+    border-radius: 6px;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+.admin-ticket button[onclick*="deleteTicket"]:hover {
+    background-color: #b02a37;
+}
+
+
+/* Professional Priority Filter */
+
+.priority-filter {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin: 25px 0;
+    padding: 22px 25px;
+    background: #f8faff;
+    border: 1px solid #dce5f0;
+    border-radius: 10px;
+}
+
+.priority-filter label {
+    color: #1e3a5f;
+    font-size: 16px;
+    font-weight: 600;
+}
+
+.priority-filter select {
+    width: 220px;
+    padding: 13px 15px;
+    background-color: white;
+    border: 1px solid #cbd5e1;
+    border-radius: 8px;
+    color: #1e3a5f;
+    font-size: 15px;
+    cursor: pointer;
+    outline: none;
+}
+
+.priority-filter select:focus {
+    border-color: #1e3a5f;
+    box-shadow: 0 0 5px rgba(30, 58, 95, 0.2);
+}
+
+@media (max-width: 600px) {
+    .priority-filter {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .priority-filter select {
+        width: 100%;
+    }
+}
+
+
+/* Mobile Responsive Design */
+
+@media (max-width: 768px) {
+
+    header {
+        flex-direction: column;
+        padding: 15px;
+    }
+
+    nav {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .hero {
+        padding: 50px 20px;
+        text-align: center;
+    }
+
+    .tracking-container,
+    .admin-container {
+        width: 90%;
+        padding: 20px;
+        box-sizing: border-box;
+    }
+
+    .dashboard-summary {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 10px;
+    }
+
+    .admin-search input {
+        width: 100%;
+        margin-bottom: 12px;
+    }
+
+    .admin-search button {
+        width: 100%;
+        margin-left: 0;
+    }
+
+    .admin-ticket button {
+        margin: 8px 5px 0 0;
+    }
+
+}
+
+
+/* =================================
+   FIXFLOW - PROFESSIONAL UI DESIGN
+================================= */
+
+/* Global Design */
+
+body {
+    font-family: "Segoe UI", Arial, sans-serif;
+    background: #f5f8ff;
+    color: #172554;
+    line-height: 1.6;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+/* Header */
+
+header {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    padding: 18px 8%;
+    background: rgba(255, 255, 255, 0.97);
+    border-bottom: 1px solid #e2e8f0;
+    box-shadow: 0 4px 18px rgba(15, 23, 42, 0.06);
+}
+
+.logo {
+    font-size: 32px;
+    font-weight: 800;
+    letter-spacing: -1px;
+    color: #2563eb;
+}
+
+nav {
+    display: flex;
+    align-items: center;
+    gap: 32px;
+}
+
+nav a {
+    margin-left: 0;
+    font-weight: 600;
+    transition: 0.3s ease;
+}
+
+nav a:hover {
+    color: #2563eb;
+}
+
+/* Hero Section */
+
+.hero {
+    min-height: 500px;
+    padding: 80px 10%;
+    background:
+        radial-gradient(circle at 85% 20%, #bfdbfe 0, transparent 30%),
+        linear-gradient(120deg, #eff6ff, #dbeafe);
+}
+
+.hero-content {
+    max-width: 780px;
+}
+
+.tagline {
+    display: inline-block;
+    padding: 8px 15px;
+    background: #dbeafe;
+    border-radius: 30px;
+    color: #1d4ed8;
+    letter-spacing: 1.5px;
+}
+
+.hero h1 {
+    font-size: clamp(36px, 5vw, 54px);
+    font-weight: 800;
+    letter-spacing: -1.5px;
+}
+
+.description {
+    max-width: 600px;
+    font-size: 18px;
+}
+
+/* Common Buttons */
+
+button {
+    font-family: inherit;
+    font-weight: 600;
+    transition: all 0.25s ease;
+    box-shadow: 0 5px 12px rgba(37, 99, 235, 0.15);
+}
+
+button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 18px rgba(37, 99, 235, 0.22);
+}
+
+/* Issue Form */
+
+.issue-section {
+    background: linear-gradient(180deg, #f1f5ff, #f8faff);
+}
+
+.issue-container {
+    border: 1px solid #e2e8f0;
+    border-radius: 18px;
+    box-shadow: 0 15px 40px rgba(15, 23, 42, 0.08);
+}
+
+.issue-container h2,
+.tracking-container h2,
+.admin-container h2 {
+    font-size: 28px;
+    font-weight: 750;
+}
+
+#issueForm label,
+.tracking-container label {
+    color: #334155;
+    font-size: 14px;
+}
+
+#issueForm input,
+#issueForm select,
+#issueForm textarea,
+.tracking-container input,
+.admin-search input {
+    font-family: inherit;
+    background: #f8fafc;
+    border: 1px solid #cbd5e1;
+    border-radius: 9px;
+    transition: 0.25s ease;
+}
+
+#issueForm input:focus,
+#issueForm select:focus,
+#issueForm textarea:focus,
+.tracking-container input:focus,
+.admin-search input:focus {
+    outline: none;
+    background: white;
+    border-color: #2563eb;
+    box-shadow: 0 0 0 4px rgba(37, 99, 235, 0.10);
+}
+
+/* Tracking Section */
+
+.tracking-section {
+    background: #f1f5ff;
+}
+
+.tracking-container {
+    border: 1px solid #e2e8f0;
+    border-radius: 18px;
+    box-shadow: 0 15px 40px rgba(15, 23, 42, 0.07);
+}
+
+.tracking-container button {
+    background: linear-gradient(135deg, #2563eb, #1d4ed8);
+}
+
+/* Services */
+
+.services {
+    padding: 80px 8%;
+    background: white;
+}
+
+.services h2,
+.about h2 {
+    font-size: 32px;
+    font-weight: 800;
+}
+
+.service-card {
+    flex: 1 1 250px;
+    max-width: 340px;
+    min-height: 190px;
+    border: 1px solid #e2e8f0;
+    border-radius: 16px;
+    box-shadow: 0 8px 25px rgba(15, 23, 42, 0.05);
+    transition: all 0.3s ease;
+}
+
+.service-card:hover {
+    transform: translateY(-8px);
+    border-color: #93c5fd;
+    box-shadow: 0 15px 30px rgba(37, 99, 235, 0.12);
+}
+
+.service-card h3 {
+    font-size: 19px;
+}
+
+/* About Section */
+
+.about {
+    padding: 75px 10%;
+    background: linear-gradient(120deg, #eff6ff, #dbeafe);
+}
+
+.about p {
+    max-width: 750px;
+    margin: auto;
+    font-size: 18px;
+}
+
+/* Admin Panel */
+
+.admin-section {
+    background: #f1f5f9;
+    padding: 80px 20px;
+}
+
+.admin-container {
+    max-width: 1050px;
+    border: 1px solid #e2e8f0;
+    border-radius: 18px;
+    box-shadow: 0 12px 35px rgba(15, 23, 42, 0.07);
+}
+
+.dashboard-summary {
+    gap: 18px;
+}
+
+.summary-card {
+    background: linear-gradient(145deg, #ffffff, #eff6ff);
+    border: 1px solid #dbeafe;
+    border-radius: 14px;
+    transition: 0.25s ease;
+}
+
+.summary-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 10px 22px rgba(37, 99, 235, 0.10);
+}
+
+.summary-card h3 {
+    font-size: 14px;
+    font-weight: 700;
+}
+
+.summary-card p {
+    font-size: 34px;
+    font-weight: 800;
+}
+
+/* Admin Search */
+
+.admin-search {
+    background: #f8fafc;
+    border: 1px solid #e2e8f0;
+    border-radius: 14px;
+}
+
+.admin-search input {
+    background: white;
+}
+
+/* Priority Filter */
+
+.priority-filter {
+    background: #f8fafc;
+    border: 1px solid #e2e8f0;
+    border-radius: 14px;
+}
+
+/* Admin Ticket Cards */
+
+.admin-ticket {
+    background: white;
+    border: 1px solid #dbeafe;
+    border-left: 5px solid #2563eb;
+    border-radius: 14px;
+    box-shadow: 0 6px 18px rgba(15, 23, 42, 0.05);
+    transition: 0.25s ease;
+}
+
+.admin-ticket:hover {
+    box-shadow: 0 10px 25px rgba(37, 99, 235, 0.10);
+}
+
+.admin-ticket select {
+    font-family: inherit;
+    background: #f8fafc;
+    cursor: pointer;
+}
+
+.admin-ticket button[onclick*="deleteTicket"] {
+    background: #dc3545;
+}
+
+.admin-ticket button[onclick*="deleteTicket"]:hover {
+    background: #b02a37;
+}
+
+/* Footer */
+
+footer {
+    background: #0f172a;
+    padding: 28px 15px;
+    color: #cbd5e1;
+    letter-spacing: 0.3px;
+}
+
+/* Mobile & Tablet Responsive */
+
+@media (max-width: 768px) {
+
+    header {
+        padding: 16px 5%;
+        gap: 15px;
+    }
+
+    nav {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 18px;
+    }
+
+    .hero {
+        min-height: 400px;
+        padding: 55px 7%;
+    }
+
+    .hero h1 {
+        font-size: 36px;
+    }
+
+    .description {
+        font-size: 16px;
+    }
+
+    .services {
+        padding: 55px 6%;
+    }
+
+    .service-container {
+        gap: 18px;
+    }
+
+    .service-card {
+        width: 100%;
+        max-width: 100%;
+    }
+
+    .tracking-container,
+    .admin-container,
+    .issue-container {
+        width: 100%;
+        padding: 22px;
+    }
+
+    .dashboard-summary {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 12px;
+    }
+
+    .summary-card {
+        padding: 20px 10px;
+    }
+
+    .admin-search input,
+    .admin-search button {
+        width: 100%;
+        margin: 6px 0;
+    }
+
+    .priority-filter {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .priority-filter select {
+        width: 100%;
+    }
+
+    .admin-ticket button {
+        margin: 8px 5px 0 0;
+    }
+}
+
+@media (max-width: 400px) {
+
+    .hero h1 {
+        font-size: 30px;
+    }
+
+    .dashboard-summary {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .summary-card h3 {
+        font-size: 12px;
+    }
+
+    .summary-card p {
+        font-size: 26px;
+    }
+}
+
+
+/* Professional Interaction Effects */
+
+input:hover,
+select:hover,
+textarea:hover {
+    border-color: #93c5fd;
+}
+
+input,
+select,
+textarea {
+    transition: all 0.3s ease;
+}
+
+button:active {
+    transform: scale(0.97);
+}
+
+/* Better Section Spacing */
+
+.services,
+.about,
+.tracking-section,
+.admin-section {
+    scroll-margin-top: 30px;
+}
+
+/* Better Text Selection */
+
+::selection {
+    background: #bfdbfe;
+    color: #1e3a8a;
+}
+
+/* Smooth Card Effects */
+
+.service-card,
+.summary-card,
+.admin-ticket {
+    transition: all 0.3s ease;
+}
